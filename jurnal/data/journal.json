@@ -3218,8 +3218,8 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, Fib 0.75 tren naik, RSI divergence, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": ""
+  "hasil": "tidak terisi",
+  "R": 0
  },
  {
   "id": "2026-12-01|Aturan Eliz|SOXLB",
@@ -3308,8 +3308,8 @@
   "keyakinan": "",
   "alasan": "deviasi atas gagal bertahan, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": ""
+  "hasil": "tidak terisi",
+  "R": 0
  },
  {
   "id": "2026-12-01|Aturan Eliz|DOGE",
@@ -3560,8 +3560,8 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": ""
+  "hasil": "kedaluwarsa",
+  "R": 1.48
  },
  {
   "id": "2026-12-02|Aturan Eliz|SPCXB",
@@ -4190,8 +4190,8 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "FOMC hari ini atau besok: berita memicu noise. Eliz tetap hanya trading bila ada trigger jelas.",
-  "hasil": "menunggu",
-  "R": ""
+  "hasil": "SL",
+  "R": -1
  },
  {
   "id": "2026-12-08|Aturan Eliz|LINK",
